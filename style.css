@@ -245,3 +245,141 @@ footer {
   line-height: 1;
   border-radius: 22px;
 }
+
+/* ===== ABOUT NASA ===== */
+.nasa-info {
+  max-width: 1000px;
+  margin: 4rem auto;
+  padding: 2.5rem 2rem;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.07),
+    rgba(255, 255, 255, 0.02)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 18px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(6px);
+  line-height: 1.75;
+}
+
+.nasa-info .section-title {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+.nasa-info .section-title::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 3px;
+  margin: 0.6rem auto 0;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #fc3d21, #0b3d91);
+}
+
+/* sub headings */
+.nasa-info h3 {
+  margin: 2rem 0 0.6rem;
+  padding-left: 0.8rem;
+  border-left: 4px solid #fc3d21;
+  font-size: 1.25rem;
+}
+
+.nasa-info p {
+  margin: 0 0 1rem;
+  opacity: 0.92;
+}
+
+/* achievements list as a timeline */
+.nasa-info ul {
+  list-style: none;
+  margin: 0.5rem 0 1rem;
+  padding: 0 0 0 1.4rem;
+  border-left: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.nasa-info ul li {
+  position: relative;
+  margin-bottom: 0.7rem;
+  padding: 0.55rem 0.9rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.nasa-info ul li::before {
+  content: "";
+  position: absolute;
+  left: -1.95rem;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  transform: translateY(-50%);
+  background: #fc3d21;
+  border: 2px solid #0b3d91;
+  border-radius: 50%;
+}
+
+.nasa-info ul li:hover {
+  transform: translateX(6px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* links list shown as buttons */
+.nasa-info ul:last-of-type {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  padding: 0;
+  border-left: none;
+}
+
+.nasa-info ul:last-of-type li {
+  margin: 0;
+  padding: 0;
+  background: none;
+}
+
+.nasa-info ul:last-of-type li::before {
+  display: none;
+}
+
+.nasa-info ul:last-of-type li:hover {
+  transform: none;
+  background: none;
+}
+
+.nasa-info a {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  background: linear-gradient(135deg, #0b3d91, #1e63d6);
+  border-radius: 999px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.nasa-info a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(30, 99, 214, 0.55);
+}
+
+/* mobile */
+@media (max-width: 600px) {
+  .nasa-info {
+    margin: 2rem 1rem;
+    padding: 1.5rem 1.2rem;
+  }
+  .nasa-info .section-title {
+    font-size: 1.6rem;
+  }
+}
